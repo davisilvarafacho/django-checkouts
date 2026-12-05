@@ -2,6 +2,13 @@
 
 Todas as mudanças relevantes deste projeto são registradas aqui.
 
+## [1.2.0](https://github.com/davisilvarafacho/django-checkouts/compare/v1.1.0...v1.2.0) (2026-12-05)
+
+
+### Features
+
+* aceitar Django 6 e superiores ([9e90029](https://github.com/davisilvarafacho/django-checkouts/commit/9e900290987a758994000d35074d7b846b96058e))
+
 ## [1.1.0](https://github.com/davisilvarafacho/django-checkouts/compare/v1.0.1...v1.1.0) (2026-11-21)
 
 
